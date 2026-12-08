@@ -1,0 +1,392 @@
+@property --cf-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+.card {
+  --cf-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --mx: 50%;
+  --my: 0%;
+  --cf-spot-fill: #78716c1a;
+  --cf-spot-edge: #a62e3873;
+  --cf-sweep: #a62e38d9;
+  --cf-field-bg: color-mix(in srgb, var(--foreground) 2.5%, transparent);
+  --cf-field-bg-focus: color-mix(in srgb, var(--foreground) 1.5%, transparent);
+  --cf-edge: color-mix(in srgb, var(--foreground) 13%, transparent);
+  --cf-edge-hover: color-mix(in srgb, var(--foreground) 24%, transparent);
+  --cf-edge-focus: color-mix(in srgb, var(--foreground) 40%, transparent);
+  --cf-ring: #a62e3821;
+  --cf-glow: #a62e3847;
+  --cf-btn-glow: #a62e3880;
+  --cf-spinner: #f3a2a9;
+  --cf-particle: #a62e38;
+  --cf-accent-text: #a62e38;
+  --cf-danger: var(--destructive);
+  isolation: isolate;
+  position: relative;
+}
+
+:global(html.dark) .card {
+  --cf-spot-fill: #78716c1f;
+  --cf-spot-edge: #e2808880;
+  --cf-sweep: #ec8e96f2;
+  --cf-field-bg: color-mix(in srgb, var(--foreground) 3.5%, transparent);
+  --cf-field-bg-focus: color-mix(in srgb, var(--foreground) 5%, transparent);
+  --cf-edge: color-mix(in srgb, var(--foreground) 11%, transparent);
+  --cf-edge-hover: color-mix(in srgb, var(--foreground) 19%, transparent);
+  --cf-edge-focus: color-mix(in srgb, var(--foreground) 34%, transparent);
+  --cf-ring: #d6687129;
+  --cf-glow: #d668714d;
+  --cf-btn-glow: #c448528c;
+  --cf-spinner: #a62e38;
+  --cf-particle: #e0808a;
+  --cf-accent-text: #e8959c;
+}
+
+.content {
+  z-index: 1;
+  position: relative;
+}
+
+.viewport {
+  border-radius: inherit;
+  overflow: hidden;
+}
+
+.spotFill,
+.spotEdge,
+.sweep {
+  pointer-events: none;
+  border-radius: inherit;
+  position: absolute;
+}
+
+.spotFill,
+.spotEdge {
+  opacity: 0;
+  transition: opacity 0.6s var(--cf-ease);
+  display: none;
+}
+
+.spotFill {
+  z-index: 0;
+  background: radial-gradient(520px circle at var(--mx) var(--my), var(--cf-spot-fill), transparent 70%);
+  inset: 0;
+}
+
+.spotEdge,
+.sweep {
+  z-index: 2;
+  padding: 1px;
+  inset: -1px;
+  -webkit-mask-image: linear-gradient(#000 0 0), linear-gradient(#000 0 0);
+  -webkit-mask-position: 0 0, 0 0;
+  -webkit-mask-size: auto, auto;
+  -webkit-mask-repeat: repeat, repeat;
+  -webkit-mask-clip: content-box, border-box;
+  -webkit-mask-origin: content-box, border-box;
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+}
+
+.spotEdge {
+  background: radial-gradient(300px circle at var(--mx) var(--my), var(--cf-spot-edge), transparent 72%);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .spotFill,
+  .spotEdge {
+    display: block;
+  }
+  .card[data-spotlight="on"] .spotFill,
+  .card[data-spotlight="on"] .spotEdge,
+  .card:hover .spotFill,
+  .card:hover .spotEdge {
+    opacity: 1;
+  }
+}
+
+.sweep {
+  opacity: 0;
+  background: conic-gradient(from var(--cf-angle), transparent 0turn, transparent 0.56turn, var(--cf-sweep) 0.8turn, transparent 0.97turn);
+  transition: opacity 0.5s var(--cf-ease);
+  animation: 3.2s linear infinite paused cf-sweep;
+}
+
+.card[data-sending="true"] .sweep {
+  opacity: 1;
+  animation-play-state: running;
+}
+
+@keyframes cf-sweep {
+  to {
+    --cf-angle: 360deg;
+  }
+}
+
+.enter {
+  animation: cf-enter 0.7s var(--cf-ease) backwards;
+  animation-delay: calc(var(--i, 0) * 60ms + 40ms);
+}
+
+@keyframes cf-enter {
+  0% {
+    opacity: var(--tw-enter-opacity, 1);
+    transform: translate3d(var(--tw-enter-translate-x, 0), var(--tw-enter-translate-y, 0), 0);
+  }
+}
+
+.field {
+  background: var(--cf-field-bg);
+  box-shadow: inset 0 0 0 1px var(--cf-edge), 0 0 0 0 transparent, 0 0 0 0 transparent;
+  cursor: text;
+  transition: box-shadow 0.42s var(--cf-ease), background-color 0.42s var(--cf-ease);
+  border-radius: 14px;
+  position: relative;
+}
+
+.field:hover {
+  box-shadow: inset 0 0 0 1px var(--cf-edge-hover), 0 0 0 0 transparent, 0 0 0 0 transparent;
+}
+
+.field:focus-within {
+  background: var(--cf-field-bg-focus);
+  box-shadow: inset 0 0 0 1px var(--cf-edge-focus), 0 0 0 4px var(--cf-ring), 0 10px 26px -14px var(--cf-glow);
+}
+
+.field[data-invalid="true"] {
+  --cf-edge: color-mix(in srgb, var(--cf-danger) 50%, transparent);
+  --cf-edge-hover: color-mix(in srgb, var(--cf-danger) 65%, transparent);
+  --cf-edge-focus: color-mix(in srgb, var(--cf-danger) 75%, transparent);
+  --cf-ring: color-mix(in srgb, var(--cf-danger) 13%, transparent);
+  --cf-glow: transparent;
+}
+
+.fieldArea {
+  padding: 26px 0 10px;
+}
+
+.control {
+  border-radius: inherit;
+  width: 100%;
+  color: var(--foreground);
+  font: inherit;
+  box-shadow: none;
+  appearance: none;
+  background: transparent;
+  border: 0;
+  outline: none;
+  margin: 0;
+  padding: 24px 16px 8px;
+  font-size: 16px;
+  line-height: 24px;
+  display: block;
+}
+
+.card .control:focus,
+.card .control:focus-visible {
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.control::placeholder {
+  color: transparent;
+}
+
+.control:disabled {
+  cursor: not-allowed;
+}
+
+.control:-webkit-autofill {
+  -webkit-text-fill-color: var(--foreground);
+  caret-color: var(--foreground);
+  transition: background-color 600000s, color 600000s;
+}
+
+.controlArea {
+  resize: none;
+  scrollbar-width: thin;
+  min-height: 120px;
+  max-height: 300px;
+  padding: 0 16px;
+  overflow-y: auto;
+}
+
+@media (min-width: 640px) {
+  .control {
+    font-size: 15px;
+  }
+}
+
+.ltrControl {
+  padding-right: 44px;
+}
+
+:global([dir="rtl"]) .ltrControl {
+  text-align: right;
+  padding-left: 44px;
+  padding-right: 16px;
+}
+
+.label {
+  max-width: calc(100% - 32px);
+  color: var(--muted-foreground);
+  white-space: nowrap;
+  pointer-events: none;
+  transform-origin: 0 0;
+  transition: transform 0.36s var(--cf-ease), color 0.36s var(--cf-ease);
+  top: 16px;
+  font-size: 15px;
+  line-height: 24px;
+  position: absolute;
+  inset-inline-start: 16px;
+}
+
+:global([dir="rtl"]) .label {
+  transform-origin: 100% 0;
+}
+
+.control:focus + .label,
+.control:not(:placeholder-shown) + .label,
+.control:-webkit-autofill + .label {
+  transform: translateY(-10px) scale(0.76);
+}
+
+.control:focus + .label {
+  color: color-mix(in srgb, var(--foreground) 78%, transparent);
+}
+
+.field[data-invalid="true"] .label {
+  color: color-mix(in srgb, var(--cf-danger) 80%, var(--foreground));
+}
+
+.slot {
+  gap: 12px;
+  min-height: 22px;
+  padding: 6px 4px 0;
+  font-size: 12px;
+  line-height: 16px;
+  display: flex;
+}
+
+.counter {
+  color: var(--muted-foreground);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  margin-inline-start: auto;
+  transition: opacity 0.25s ease, filter 0.25s ease;
+}
+
+.counter[data-near="true"] {
+  color: color-mix(in srgb, var(--foreground) 85%, transparent);
+}
+
+.submit {
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  place-items: center;
+  height: 48px;
+  font-size: 15px;
+  font-weight: 500;
+  display: grid;
+  position: relative;
+  overflow: hidden;
+}
+
+.card .submit[data-tone="dim"] {
+  background: color-mix(in srgb, var(--foreground) 6%, transparent);
+  color: color-mix(in srgb, var(--foreground) 50%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--foreground) 9%, transparent), 0 10px 24px -12px transparent;
+  cursor: not-allowed;
+}
+
+.card .submit[data-tone="awake"] {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  box-shadow: inset 0 1px 0 #fff3, 0 10px 24px -12px var(--cf-btn-glow);
+}
+
+.card .submit[data-tone="awake"]:hover {
+  background: color-mix(in srgb, var(--primary) 94%, #a62e38);
+}
+
+.card .submit:focus-visible {
+  outline: 2px solid color-mix(in srgb, var(--foreground) 60%, transparent);
+  outline-offset: 3px;
+}
+
+.arrow {
+  transition: transform 0.32s var(--cf-ease);
+}
+
+.submit[data-tone="awake"]:hover .arrow {
+  transform: translate(2px, -2px);
+}
+
+:global([dir="rtl"]) .arrow {
+  transform: scaleX(-1);
+}
+
+:global([dir="rtl"]) .submit[data-tone="awake"]:hover .arrow {
+  transform: translate(-2px, -2px) scaleX(-1);
+}
+
+.hint {
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+
+.hint kbd {
+  font: inherit;
+  color: color-mix(in srgb, var(--foreground) 80%, transparent);
+}
+
+.formError {
+  min-height: 24px;
+  color: var(--cf-danger);
+  text-align: end;
+  text-wrap: pretty;
+  padding-top: 8px;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+@media (max-width: 639px) {
+  .formError {
+    text-align: center;
+    min-height: 40px;
+  }
+}
+
+.corner {
+  z-index: 1;
+  top: 3px;
+  position: absolute;
+  inset-inline-end: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .enter {
+    animation-name: cf-fade;
+    animation-duration: 0.32s;
+  }
+  .sweep {
+    background: var(--cf-sweep);
+    animation: none;
+  }
+  .card[data-sending="true"] .sweep {
+    opacity: 0.45;
+  }
+  .field,
+  .label,
+  .arrow {
+    transition-duration: 0.15s;
+  }
+}
+
+@keyframes cf-fade {
+  0% {
+    opacity: 0;
+  }
+}

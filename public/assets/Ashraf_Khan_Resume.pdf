@@ -1,0 +1,89 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 5304 >>
+stream
+BT /F2 21 Tf 0.05 0.07 0.12 rg 1 0 0 1 48 790 Tm (ASHRAF KHAN) Tj ET
+BT /F2 11.5 Tf 0.25 0.28 0.34 rg 1 0 0 1 48 772 Tm (Full-Stack Developer | Java & React.js) Tj ET
+BT /F1 9.5 Tf 0.25 0.28 0.34 rg 1 0 0 1 48 757 Tm (Delhi / Bengaluru, India  |  ashraf.connect@gmail.com  |  +91 9341680534) Tj ET
+BT /F1 9.5 Tf 0.25 0.28 0.34 rg 1 0 0 1 48 744 Tm (LinkedIn: linkedin.com/in/ashraf-khan-code  |  GitHub: github.com/ashrafkhanlive) Tj ET
+q 0.15 0.18 0.24 RG 1.00 w 48 734 m 547 734 l S Q
+BT /F2 10.5 Tf 0.65 0.18 0.22 rg 1 0 0 1 48 716 Tm (PROFESSIONAL SUMMARY) Tj ET
+q 0.65 0.18 0.22 RG 0.80 w 48 711 m 547 711 l S Q
+BT /F1 9.8 Tf 0.08 0.09 0.11 rg 1 0 0 1 48 697 Tm (Full-Stack Developer specializing in Java, Spring Boot, Hibernate/JPA, REST APIs, MySQL, and) Tj ET
+BT /F1 9.8 Tf 0.08 0.09 0.11 rg 1 0 0 1 48 683.5 Tm (React.js with 1+ years of hands-on experience building high-performance web applications.) Tj ET
+BT /F1 9.8 Tf 0.08 0.09 0.11 rg 1 0 0 1 48 670.0 Tm (Focused on clean layered backend architecture, responsive UI engineering, and reliable) Tj ET
+BT /F1 9.8 Tf 0.08 0.09 0.11 rg 1 0 0 1 48 656.5 Tm (delivery.) Tj ET
+BT /F2 10.5 Tf 0.65 0.18 0.22 rg 1 0 0 1 48 633.0 Tm (TECHNICAL SKILLS) Tj ET
+q 0.65 0.18 0.22 RG 0.80 w 48 628.0 m 547 628.0 l S Q
+BT /F2 9.5 Tf 0.08 0.09 0.11 rg 1 0 0 1 48 614.0 Tm (Backend:) Tj ET
+BT /F1 9.5 Tf 0.08 0.09 0.11 rg 1 0 0 1 140 614.0 Tm (Java, Spring Boot, Hibernate / JPA, REST APIs, Spring Data JPA, PHP, Laravel, Prisma) Tj ET
+BT /F2 9.5 Tf 0.08 0.09 0.11 rg 1 0 0 1 48 600.0 Tm (Frontend:) Tj ET
+BT /F1 9.5 Tf 0.08 0.09 0.11 rg 1 0 0 1 140 600.0 Tm (React.js, TypeScript, JavaScript, Next.js, Tailwind CSS, Bootstrap, HTML5, CSS3, Framer Motion) Tj ET
+BT /F2 9.5 Tf 0.08 0.09 0.11 rg 1 0 0 1 48 586.0 Tm (Databases:) Tj ET
+BT /F1 9.5 Tf 0.08 0.09 0.11 rg 1 0 0 1 140 586.0 Tm (MySQL, PostgreSQL, MongoDB, SQLite, Firebase, Supabase) Tj ET
+BT /F2 9.5 Tf 0.08 0.09 0.11 rg 1 0 0 1 48 572.0 Tm (Tools & Platforms:) Tj ET
+BT /F1 9.5 Tf 0.08 0.09 0.11 rg 1 0 0 1 140 572.0 Tm (Git, GitHub, Docker, Vite, npm, Yarn, Sentry) Tj ET
+BT /F2 10.5 Tf 0.65 0.18 0.22 rg 1 0 0 1 48 548.0 Tm (EXPERIENCE) Tj ET
+q 0.65 0.18 0.22 RG 0.80 w 48 543.0 m 547 543.0 l S Q
+BT /F2 10.2 Tf 0.08 0.09 0.11 rg 1 0 0 1 48 529.0 Tm (Full-Stack Engineer) Tj ET
+BT /F1 9.2 Tf 0.30 0.34 0.40 rg 1 0 0 1 442 529.0 Tm (Jun 2026 - Jul 2026) Tj ET
+BT /F1 9.3 Tf 0.30 0.34 0.40 rg 1 0 0 1 48 516.0 Tm (Tap Academy  |  Bengaluru, India \(Remote ∑ Contract\)) Tj ET
+BT /F1 9.3 Tf 0.08 0.09 0.11 rg 1 0 0 1 56 503.0 Tm (- Contributed to backend development, building and maintaining REST APIs and server-side) Tj ET
+BT /F1 9.3 Tf 0.08 0.09 0.11 rg 1 0 0 1 56 490.5 Tm (  business logic.) Tj ET
+BT /F1 9.3 Tf 0.08 0.09 0.11 rg 1 0 0 1 56 478.0 Tm (- Coordinated between frontend and backend development to align implementation with) Tj ET
+BT /F1 9.3 Tf 0.08 0.09 0.11 rg 1 0 0 1 56 465.5 Tm (  product requirements.) Tj ET
+BT /F1 9.3 Tf 0.08 0.09 0.11 rg 1 0 0 1 56 453.0 Tm (- Structured and managed engineering tasks across the team to keep sprint delivery smooth.) Tj ET
+BT /F2 10.2 Tf 0.08 0.09 0.11 rg 1 0 0 1 48 436.5 Tm (Backend Developer Intern) Tj ET
+BT /F1 9.2 Tf 0.30 0.34 0.40 rg 1 0 0 1 442 436.5 Tm (Jun 2025 - Sep 2026) Tj ET
+BT /F1 9.3 Tf 0.30 0.34 0.40 rg 1 0 0 1 48 423.5 Tm (Shifra Training and Development Center  |  Bengaluru, India \(Remote ∑ Internship\)) Tj ET
+BT /F1 9.3 Tf 0.08 0.09 0.11 rg 1 0 0 1 56 410.5 Tm (- Developed backend endpoints, relational database schemas, and service-layer validations.) Tj ET
+BT /F1 9.3 Tf 0.08 0.09 0.11 rg 1 0 0 1 56 398.0 Tm (- Collaborated on API integration, debugging, and clean code reviews.) Tj ET
+BT /F2 10.2 Tf 0.08 0.09 0.11 rg 1 0 0 1 48 381.5 Tm (Programming & Algorithms Trainee) Tj ET
+BT /F1 9.2 Tf 0.30 0.34 0.40 rg 1 0 0 1 442 381.5 Tm (Apr 2026 - Aug 2026) Tj ET
+BT /F1 9.3 Tf 0.30 0.34 0.40 rg 1 0 0 1 48 368.5 Tm (Coding Shuttle  |  Bengaluru, India \(Remote ∑ Training\)) Tj ET
+BT /F1 9.3 Tf 0.08 0.09 0.11 rg 1 0 0 1 56 355.5 Tm (- Strengthened core Java, data structures, algorithms, and problem-solving fundamentals.) Tj ET
+BT /F2 10.5 Tf 0.65 0.18 0.22 rg 1 0 0 1 48 329.0 Tm (EDUCATION) Tj ET
+q 0.65 0.18 0.22 RG 0.80 w 48 324.0 m 547 324.0 l S Q
+BT /F2 10 Tf 0.08 0.09 0.11 rg 1 0 0 1 48 310.0 Tm (BCA in Software Engineering  -  University of India) Tj ET
+BT /F1 9.2 Tf 0.30 0.34 0.40 rg 1 0 0 1 442 310.0 Tm (2023 - 2026) Tj ET
+BT /F1 9.3 Tf 0.30 0.34 0.40 rg 1 0 0 1 48 297.0 Tm (Delhi, India  |  GPA: 8.5 / 10.0  |  Graduation Project: DevAura) Tj ET
+BT /F2 10 Tf 0.08 0.09 0.11 rg 1 0 0 1 48 282.0 Tm (High School \(Science Stream\)  -  Millat College) Tj ET
+BT /F1 9.2 Tf 0.30 0.34 0.40 rg 1 0 0 1 442 282.0 Tm (2021 - 2023) Tj ET
+BT /F1 9.3 Tf 0.30 0.34 0.40 rg 1 0 0 1 48 269.0 Tm (Bihar, India  |  Score: 78.5%) Tj ET
+BT /F2 10.5 Tf 0.65 0.18 0.22 rg 1 0 0 1 48 249.0 Tm (CERTIFICATIONS & ACHIEVEMENTS) Tj ET
+q 0.65 0.18 0.22 RG 0.80 w 48 244.0 m 547 244.0 l S Q
+BT /F1 9.4 Tf 0.08 0.09 0.11 rg 1 0 0 1 52 230.0 Tm (- Full Stack Development Internship - Tap Academy \(Jul 2026\)) Tj ET
+BT /F1 9.4 Tf 0.08 0.09 0.11 rg 1 0 0 1 52 217.0 Tm (- Software Engineer Certificate - HackerRank) Tj ET
+BT /F1 9.4 Tf 0.08 0.09 0.11 rg 1 0 0 1 52 204.0 Tm (- Problem Solving Certificate - HackerRank) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5758
+%%EOF

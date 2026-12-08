@@ -1,0 +1,98 @@
+@property --list-fade-top {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 0;
+}
+@property --list-fade-bottom {
+  syntax: "<number>";
+  inherits: false;
+  initial-value: 0;
+}
+
+.faded {
+  --t: var(--list-fade-top);
+  --b: var(--list-fade-bottom);
+  --list-mask: linear-gradient(
+    to bottom,
+    rgb(0 0 0 / calc(1 - var(--t))) 0px,
+    rgb(0 0 0 / calc(1 - var(--t) * 0.82)) 5px,
+    rgb(0 0 0 / calc(1 - var(--t) * 0.63)) 10px,
+    rgb(0 0 0 / calc(1 - var(--t) * 0.42)) 15px,
+    rgb(0 0 0 / calc(1 - var(--t) * 0.22)) 22px,
+    rgb(0 0 0 / calc(1 - var(--t) * 0.08)) 30px,
+    #000 40px,
+    #000 calc(100% - 64px),
+    rgb(0 0 0 / calc(1 - var(--b) * 0.08)) calc(100% - 48px),
+    rgb(0 0 0 / calc(1 - var(--b) * 0.22)) calc(100% - 35px),
+    rgb(0 0 0 / calc(1 - var(--b) * 0.42)) calc(100% - 24px),
+    rgb(0 0 0 / calc(1 - var(--b) * 0.63)) calc(100% - 15px),
+    rgb(0 0 0 / calc(1 - var(--b) * 0.82)) calc(100% - 8px),
+    rgb(0 0 0 / calc(1 - var(--b))) 100%
+  );
+  -webkit-mask-image: var(--list-mask);
+  mask-image: var(--list-mask);
+  transition: --list-fade-top 0.3s, --list-fade-bottom 0.3s;
+}
+
+.testimonialTrack {
+  animation: testimonial-scroll var(--duration, 54s) linear infinite;
+}
+@keyframes testimonial-scroll {
+  to {
+    transform: translateY(-50%);
+  }
+}
+.testimonialTrack[data-paused] {
+  animation-play-state: paused;
+}
+:global([data-stretch-link]):hover .testimonialTrack,
+:global([data-stretch-link]):focus-within .testimonialTrack {
+  animation-play-state: paused;
+}
+
+.testimonialItem {
+  transition: border-color 0.3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .testimonialTrack {
+    animation: none;
+  }
+}
+
+.marquee {
+  display: flex;
+  overflow-x: clip;
+}
+.marqueeTrack {
+  width: max-content;
+  animation: marquee-anim var(--marquee-duration) linear infinite;
+  flex: none;
+  display: flex;
+}
+.marqueeTrack[data-direction="right"] {
+  animation-direction: reverse;
+}
+.marqueeCopy {
+  flex: none;
+  align-items: center;
+  display: flex;
+}
+.marquee[data-pause-on-hover]:hover .marqueeTrack {
+  animation-play-state: paused;
+}
+@keyframes marquee-anim {
+  to {
+    transform: translate(-50%);
+  }
+}
+@media (max-width: 767px) {
+  .marqueeTrack {
+    animation-duration: var(--marquee-duration-m);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marqueeTrack {
+    animation: none;
+  }
+}
