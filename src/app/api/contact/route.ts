@@ -51,7 +51,7 @@ export async function POST(request: NextRequest) {
         email,
         message,
       };
-      await fs.appendFile(logPath, JSON.stringify(record) + '\n', 'utf-8');
+      fs.appendFile(logPath, JSON.stringify(record) + '\n', 'utf-8');
       savedLocally = true;
     } catch {
       savedLocally = false;
